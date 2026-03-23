@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Culture Clash: Turkey vs Spain</title>
+  <meta name="description" content="A fun and educational quiz game teaching cultural differences between Turkey and Spain.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="mute-container">
+    <button id="btn-mute" class="btn-icon" onclick="toggleMute()" title="Toggle Sound">🔊</button>
+  </div>
+  
+  <div class="app-container">
+    <main id="game-root" class="fade-in"></main>
+    
+    <footer>
+      <p>Built by Aziz Berkan Hoşgül for Upschool Future Talent Program</p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
