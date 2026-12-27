@@ -1,41 +1,35 @@
-# 🎮 Culture Clash: Turkey vs Spain
+# Culture Clash: Turkey vs Spain
 
-## 📌 Project Description
-I developed an interactive and game-based web application that teaches cultural differences between Turkey and Spain. The app includes categorized and difficulty-based quiz questions, detailed explanations, user profile functionality, and a smooth, modern UI with animations and sound effects.
+A browser quiz about daily life, food, traditions and manners in Turkey and Spain. Read the question, choose the country, and learn the story behind the answer.
 
-The goal of the project is to transform cultural knowledge into an engaging learning experience using an AI-supported application development approach.
+**[Play it here](https://aziz-berkan-culture-clash.netlify.app/)**
 
----
+![A question about Ayran with two answers, Turkey and Spain](screenshots/question.png)
 
-## 🚀 Features
+## What is in the game
 
-- ✅ 25+ high-quality cultural questions  
-- 🧠 Categories and difficulty levels (Easy, Medium, Hard)  
-- 👤 Profile creation and login system  
-- 📊 Score tracking and personalized feedback  
-- 🎧 Smooth animations and sound effects  
-- 📱 Clean, responsive, and user-friendly design  
+- 42 questions in three levels: 14 easy, 14 medium and 14 hard
+- An explanation and a real-life example after each answer
+- A player profile that keeps your best and last score
+- Sounds and animations, with a mute button
 
----
+## Run it
 
-## 🎯 Purpose
+There is nothing to install. Open `index.html` in a browser, or use Docker:
 
-This project demonstrates AI-supported application development by combining cultural knowledge with a game-based learning experience.
+```bash
+docker build -t culture-clash .
+docker run -p 8080:80 culture-clash
+```
 
----
+Then open http://localhost:8080.
 
-## 👨‍💻 Author
+## How it is built
 
-**Aziz Berkan Hoşgül**
+Plain HTML, CSS and JavaScript. The questions are in `questions.js` and the game is in `app.js`.
 
----
+Profiles are saved only in your own browser and the password is not encrypted, so do not use a real password.
 
-## 🎓 Program
+## About
 
-Built as part of the **Upschool Future Talent Program**
-
----
-
-## 🔗 Live Project
-
-👉 https://aziz-berkan-culture-clash.netlify.app/
+Built by Aziz Berkan Hoşgül with AI-supported development, as part of the Upschool Future Talent Program.
